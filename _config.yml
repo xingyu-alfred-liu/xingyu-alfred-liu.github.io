@@ -21,9 +21,9 @@ title_separator          : "Materials Science & Machine Learning (MatML) Portfol
 subtitle                 : # site tagline that appears below site title in masthead
 name                     : "Xingyu (Alfred) Liu"
 description              : "Materials Science & Machine Learning (MatML) Portfolio"
-url                      : "https://BLABABA.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+url                      : "https://xingyu-alfred-liu.me" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "BLABABA/BLABABA.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
+repository               : "xingyu-alfred-liu/BLABABA.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
 teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
 logo                     : # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
 masthead_title           : "Xingyu (Alfred) Liu" # overrides the website title displayed in the masthead, use " " for no title
